@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "agid-index-repository-manifest-v0.1",
+  "repository": "agid-africa-southern-africa-index",
+  "kind": "region-index",
+  "owner": "dawnportinfo-design",
+  "canonicalContinent": "africa",
+  "region": "southern_africa",
+  "stage": "wave-0-index",
+  "dataReady": true,
+  "sourcePlanVersion": "agid-africa-repository-creation-plan-v1",
+  "generatedAt": "2026-06-29T05:17:39.122Z",
+  "privacy": {
+    "rawAddressStorage": false,
+    "recipientStorage": false,
+    "precisePrivateCoordinates": false,
+    "witnessMaterial": false,
+    "privateKeys": false
+  },
+  "relatedRepositories": [
+    {
+      "repository": "agid-country-za",
+      "kind": "country-parent",
+      "countryCode": "ZA",
+      "countryName": "South Africa",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-zw",
+      "kind": "country-parent",
+      "countryCode": "ZW",
+      "countryName": "Zimbabwe",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-zm",
+      "kind": "country-parent",
+      "countryCode": "ZM",
+      "countryName": "Zambia",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-bw",
+      "kind": "country-parent",
+      "countryCode": "BW",
+      "countryName": "Botswana",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-na",
+      "kind": "country-parent",
+      "countryCode": "NA",
+      "countryName": "Namibia",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-mz",
+      "kind": "country-parent",
+      "countryCode": "MZ",
+      "countryName": "Mozambique",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-ls",
+      "kind": "country-parent",
+      "countryCode": "LS",
+      "countryName": "Lesotho",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-sz",
+      "kind": "country-parent",
+      "countryCode": "SZ",
+      "countryName": "Eswatini",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-sh",
+      "kind": "country-parent",
+      "countryCode": "SH",
+      "countryName": "Saint Helena",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-ac",
+      "kind": "country-parent",
+      "countryCode": "AC",
+      "countryName": "Ascension Island",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-ta",
+      "kind": "country-parent",
+      "countryCode": "TA",
+      "countryName": "Tristan da Cunha",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    }
+  ]
+}
